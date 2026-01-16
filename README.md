@@ -1,10 +1,9 @@
-# Neon QR Generator
+# QR Generator
 
 A professional, modern QR code generator with a sleek neon-themed user interface built with Python and Tkinter.
 
 ## Features
 
-- 🎨 **Professional Neon UI** - Beautiful dark theme with cyan neon accents
 - ⚡ **Real-time Preview** - See your QR code instantly after generation
 - 🗑️ **Auto-cleanup** - Automatically deletes QR codes older than 7 days
 - 💾 **Local Storage** - All QR codes saved in `qr_history` folder
@@ -53,7 +52,7 @@ QR_Gen/
 
 ## Features in Detail
 
-- **Professional Neon Design**: Clean, modern interface with smooth animations
+- **Design**: Clean, modern interface with smooth animations
 - **Auto-cleanup**: Old QR codes are automatically removed after 7 days
 - **Timestamped Files**: Each QR code is saved with a unique timestamp
 - **Focus States**: Interactive input field with neon glow effects

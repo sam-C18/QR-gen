@@ -65,7 +65,7 @@ def preview(path):
 
 
 # -----------------------
-# UI SETUP (Professional Neon)
+# UI SETUP
 # -----------------------
 root = tk.Tk()
 root.title("Neon QR Generator")
@@ -78,7 +78,7 @@ frame.pack(pady=35, padx=25)
 
 
 # -----------------------
-# PROFESSIONAL ANIMATED BORDER PULSE
+# ANIMATED BORDER PULSE
 # -----------------------
 neon_colors = ["#00D9FF", "#00B8E6", "#0099CC", "#00B8E6", "#00D9FF"]
 neon_index = 0
@@ -92,7 +92,7 @@ def pulse():
 
 
 # -----------------------
-# PROFESSIONAL HOVER ANIMATION
+# HOVER ANIMATION
 # -----------------------
 def on_enter(e):
     generate_btn.config(bg="#00D9FF", fg="#0A0A0A")
@@ -108,7 +108,7 @@ def on_entry_focus_out(e):
 
 
 # -----------------------
-# TITLE (Professional Neon)
+# TITLE 
 # -----------------------
 title = tk.Label(
     frame,
@@ -121,7 +121,7 @@ title.pack(pady=(0, 35))
 
 
 # -----------------------
-# INPUT BOX (Professional Neon Glow)
+# INPUT BOX 
 # -----------------------
 entry = tk.Entry(
     frame,
@@ -142,7 +142,7 @@ entry.bind("<FocusOut>", on_entry_focus_out)
 
 
 # -----------------------
-# BUTTON (Professional Neon)
+# BUTTON 
 # -----------------------
 generate_btn = tk.Button(
     frame,
@@ -168,7 +168,7 @@ generate_btn.bind("<Leave>", on_leave)
 
 
 # -----------------------
-# QR Preview (Professional Neon Frame)
+# QR Preview
 # -----------------------
 preview_frame = tk.Frame(
     root,
@@ -194,7 +194,7 @@ preview_label.pack(padx=8, pady=8)
 
 
 # -----------------------
-# FOOTER (Professional Accent)
+# FOOTER 
 # -----------------------
 footer = tk.Label(
     root,
